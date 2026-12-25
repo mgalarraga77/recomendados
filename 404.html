@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Recomendados se ha mudado</title>
+<script>
+  // Lleva cualquier dirección antigua (/recomendados/...) a la nueva, conservando la ruta y los parámetros.
+  (function () {
+    var p = location.pathname.replace(/^\/recomendados(\/|$)/, '/');
+    location.replace('https://recomendados.github.io' + p + location.search + location.hash);
+  })();
+</script>
+<style>
+  body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#111;color:#eee;text-align:center}
+  a{color:#ff5a6e}
+</style>
+</head>
+<body>
+  <p>Recomendados se ha mudado a<br><a href="https://recomendados.github.io/">recomendados.github.io</a></p>
+</body>
+</html>
